@@ -9,8 +9,8 @@
 
 ## Description
 
-All 2D Characters are extensions of this base class. It defines all the methods and properties to character of any type be implemented
-on a 2D scene.
+All 2D Characters are extensions of this base class. It defines all the methods
+and properties to character of any type be implemented on a 2D scene.
 
 It is still an `abstract class` so it has not all base methods implemented.
 
