@@ -1,5 +1,6 @@
 # Mestre Tramador Unity Tools' Wiki
 
+<!-- markdownlint-disable MD033 -->
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/main/docs/assets/images/logo.png"
@@ -8,8 +9,11 @@
     height="337.5"
   />
 </p>
+<!-- markdownlint-enable MD033 -->
 
 ---
+
+Welcome to the Mestre Tramador Unity Tools' Wiki!
 
 ## Table of Contents
 
