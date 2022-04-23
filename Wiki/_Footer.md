@@ -3,14 +3,14 @@
 <p align="center">
   Mestre Tramador Unity Tools is licensed under the
   <a href="https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/blob/main/LICENSE">
-    GNU GENERAL PUBLIC LICENSE Version 3
-  </a>.
+    GNU GENERAL PUBLIC LICENSE Version 3.
+  </a>
+</p>
 
-  <br />
-
+<p align="center">
   If you'd like to contribute, please read our
   <a href="https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/blob/main/docs/CONTRIBUTING.md">
-    Contribution Guidelines
-  </a>.
+    Contribution Guidelines.
+  </a>
 </p>
 <!-- markdownlint-enable MD033 -->
