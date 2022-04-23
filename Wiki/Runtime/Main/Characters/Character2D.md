@@ -4,7 +4,8 @@
 - **Type:** `Class`
 - **Namespace:** `MestreTramador`
 - **Inherits:** [`BaseMonoBehaviour`](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/BaseMonoBehaviour)
-- **Implements:** `CharacterControls`, `HasBody2D`
+- **Implements:** [`CharacterControls`](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/CharacterControls),
+`HasBody2D`
 - **Since:** `0.1.0.1`
 
 ## Description
@@ -16,9 +17,12 @@ It is still an `abstract class` so it has not all base methods implemented.
 
 ### Inherited Members
 
-<!-- #### Properties
+#### Properties
 
-... -->
+| Property                                                                                                   | Accessibility | Type   | `get`    | `set`    | Inherited From                                                                                               | Description                     |
+| ---------------------------------------------------------------------------------------------------------- | ------------- | ------ | -------- | -------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------- |
+| [`CanMove`](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/CharacterControls.CanMove) | `public`      | `bool` | `public` | `public` | [`CharacterControls`](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/CharacterControls) | Control if a Character can Move |
+| [`CanJump`](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/CharacterControls.CanJump) | `public`      | `bool` | `public` | `public` | [`CharacterControls`](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/CharacterControls) | Control if a Character can Move |
 
 #### Methods
 

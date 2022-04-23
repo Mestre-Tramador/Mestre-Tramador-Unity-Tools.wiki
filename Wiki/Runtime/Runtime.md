@@ -9,3 +9,4 @@ being them the ready-made scripts or the namespaces.
 - [Main](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/Runtime.Main)
   - [BaseMonoBehaviour](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/BaseMonoBehaviour)
   - [Character2D](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/Character2D)
+  - [CharacterControls](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/CharacterControls)
