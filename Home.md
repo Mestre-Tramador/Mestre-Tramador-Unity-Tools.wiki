@@ -1,4 +1,4 @@
-# Be welcome to the Mestre Tramador Unity Tools' Wiki!
+# Mestre Tramador Unity Tools' Wiki
 
 <p align="center">
     <img
@@ -13,8 +13,8 @@
 
 ## Table of Contents
 
-* Introduction
-* Runtime
-    * Main
-* Editor
-    * Main
+- [Introduction](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/Introduction)
+- [Runtime](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/Runtime)
+  - [Main](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/Runtime.Main)
+- [Editor](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/Editor)
+  - [Main](https://github.com/Mestre-Tramador/Mestre-Tramador-Unity-Tools/wiki/Editor.Main)
